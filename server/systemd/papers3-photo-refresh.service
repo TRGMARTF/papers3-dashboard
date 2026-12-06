@@ -1,0 +1,8 @@
+[Unit]
+Description=PaperS3 photo frame refresh (keeps cache warm, prunes old frames)
+
+[Service]
+Type=oneshot
+User=root
+# Ask the running API to rebuild the frame; this also triggers cache pruning.
+ExecStart=/usr/bin/curl -fsS --max-time 60 "http://127.0.0.1:8095/api/photo/frame?refresh=true" -o /dev/null

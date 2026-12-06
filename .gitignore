@@ -1,0 +1,35 @@
+# Build artifacts
+build/
+build_*/
+*.bin
+*.elf
+*.map
+*.merged.bin
+
+# Arduino/PlatformIO
+.pio/
+.vscode/
+*.ino.cpp
+
+# Secrets — never commit these
+secrets.h
+wifi_secrets.h
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated frames and previews
+out/
+cache/
+frame*.raw
+frame*.png
+
+# OS noise
+.DS_Store
+Thumbs.db

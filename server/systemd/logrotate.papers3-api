@@ -1,0 +1,10 @@
+/var/log/papers3-api/*.log {
+    daily
+    rotate 7
+    maxsize 5M
+    missingok
+    notifempty
+    compress
+    delaycompress
+    copytruncate
+}
